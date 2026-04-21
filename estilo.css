@@ -1,0 +1,21 @@
+
+.card{
+    transition:transform 0.3;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+.card-img-fixed{
+    height: 200px;
+    object-fit: cover;
+    width: 100px;
+}
+.carousel{
+    max-width: 800px;
+    margin: 0 auto;
+}
+.carousel-item img{
+    height: 600px;
+    object-fit: cover;
+}
